@@ -21,7 +21,7 @@
 </header>
 <main class="wrapper">
 <h1>Privacy policy</h1>
-<p class="meta">Updated · <time datetime="2026-12-30">2026-12-30</time></p>
+<p class="meta">Updated · <time datetime="2026-12-31">2026-12-31</time></p>
 <p>This policy explains how Beijing SeaWealthy Technology Co., Ltd. handles information when you use HeartPulse for iPhone or contact us about the app.</p>
 <nav class="languages" aria-label="Language">
 <a href="privacy.html" lang="en-US" hreflang="en-US" aria-current="page">English</a>
@@ -31,14 +31,15 @@
 <section>
 <h2>Camera and pulse measurements</h2>
 <p>The rear camera and flash are used when you start a pulse measurement and grant camera access. Ordinary measurements process camera frames on the iPhone and save the result after a successful reading. The local journal can include pulse rate, time, signal quality, activity tags, and notes you add.</p>
+<p>In version 3.1.0, HeartPulse processes camera frames on your iPhone without saving photos or video. When signal quality allows, the journal also stores an estimate of pulse rate variability (PRV) and distribution counts. Deleting a reading removes its estimate and counts.</p>
 </section>
 <section>
-<h2>Optional PRV recordings</h2>
-<p>When you explicitly start a PRV candidate recording on a supported device, HeartPulse can save silent video, optical data, candidate results, and associated tags in a separate cache on the device. iOS may clear this cache. HeartPulse does not transmit camera footage, optical data, or journal contents to us.</p>
+<h2>PRV recordings from older versions</h2>
+<p>Version 3.1.0 no longer offers separate PRV recording. If you started a recording in an older version, a separate cache on your device may still contain silent video, optical data, candidate results and related tags. iOS may clear the cache. You can also select Clear legacy PRV cache in Profile → Privacy &amp; data without deleting your journal. HeartPulse does not send camera footage, optical data or your journal to us.</p>
 </section>
 <section>
 <h2>Permissions, retention, and deletion</h2>
-<p>Reminders use local iOS notifications after you enable them. You can change camera or notification permissions in Settings. In Profile → Privacy & data, you can delete your journal or separately clear PRV recordings. HeartPulse keeps the journal in local app storage until you delete it. You manage device backups in iOS and exported copies at the locations you selected. Revoking camera access stops new readings but leaves existing records available.</p>
+<p>Reminders use local iOS notifications after you enable them. You can change camera or notification permissions in Settings. In Profile → Privacy &amp; data, you can delete your journal or separately clear the legacy PRV cache. HeartPulse keeps the journal in local app storage until you delete it. You manage device backups in iOS and exported copies at the locations you selected. Revoking camera access stops new readings but leaves existing records available.</p>
 </section>
 <section>
 <h2>Subscriptions and accounts</h2>
@@ -58,7 +59,7 @@
 </section>
 <section>
 <h2>Contact</h2>
-<p>For privacy questions or requests about information you shared with us, email <a href="mailto:ios@seawealthy.com">ios@seawealthy.com</a>. For records still on your iPhone, use the controls in Profile → Privacy & data.</p>
+<p>For privacy questions or requests about information you shared with us, email <a href="mailto:ios@seawealthy.com">ios@seawealthy.com</a>. For records still on your iPhone, use the controls in Profile → Privacy &amp; data.</p>
 </section>
 </main>
 <footer class="wrapper">Beijing SeaWealthy Technology Co., Ltd.</footer>
